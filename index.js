@@ -50,7 +50,7 @@ app.use(cors({
   methods:["GET","POST","PUT"]
 }))
 
-mongoose.connect("mongodb+srv://rubesh:ruu19022006@rubesh.sjsrrro.mongodb.net/notesdb?retryWrites=true&w=majority")
+mongoose.connect("mongodb+srv://rubesh:ruu19022006@rubesh.sjsrrro.mongodb.net/?appName=Rubesh")
     .then(() => console.log("Connected to MongoDB Atlas"))
     .catch(err => console.log("MongoDB connection error:", err));
 
